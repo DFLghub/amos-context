@@ -1,5 +1,5 @@
 # amOS Context — @$go Live Mirror
-**Generated:** 2026-12-19T03:05:01Z  
+**Generated:** 2026-12-20T03:04:04Z  
 **Protocol:** @$go v1.1  
 **Rule:** Any agent reading this file has current DFL operational state.  
 **Source B (live JSON):** https://context.deepfeelingslabs.com/go  
@@ -277,15 +277,15 @@ HALLAZGO CLAVE (P11 v2, 2026-09-02): el framework Gates/Authority/ΔR-approval d
 
 ## KNL SEMANTIC COMMUNITIES
 
-**Graph entropy:** 0.8799  
+**Graph entropy:** 0.7696  
 
-- **Community 11** (93 nodes): PRP como artefacto nativo, Modelo de disponibilidad en servicios digitales, Complejidad en la evaluación de costos
-- **Community 0** (7 nodes): Estrategia PRP
-- **Community 1** (4 nodes): MCP Server Behavior, RLS Trap, Cardinalidad de Inventario
-- **Community 2** (4 nodes): Abstracción de oferta, Disponibilidad de productos digitales
-- **Community 3** (4 nodes): Cost Drivers in Engineering Projects, Multiple PRPs for Project Readiness, Onboarding Capability Deficiencies
-- **Community 4** (4 nodes): Universal Platform vs. ESC
+- **Community 11** (94 nodes): PRP como artefacto nativo, Modelo de disponibilidad de servicios, Evaluación de complejidad en costos
+- **Community 0** (5 nodes): Merchant of Record, Métricas comerciales, Integraciones externas
+- **Community 1** (5 nodes): Mercader Boundary, V1_RECOMMENDED, Self-Hosting Consequences
+- **Community 2** (4 nodes): MCP Server Behavior
+- **Community 3** (4 nodes): Abstracción de oferta, Políticas de disponibilidad
+- **Community 4** (4 nodes): Plataforma Universal, ESC (Ed Square Cars), Patrón de Tenencia Owner-Scoped
 
 ---
 
-*Mirror auto-generated 2026-12-19T03:05:01Z | La Garra → DFLghub/amos-context*
+*Mirror auto-generated 2026-12-20T03:04:04Z | La Garra → DFLghub/amos-context*
